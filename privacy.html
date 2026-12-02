@@ -14,26 +14,32 @@
 <body>
 <main>
   <h1><span class="k">KPS</span><span class="a">Agent</span> — Privacy policy</h1>
-  <p><em>Last updated: 2 December 2026</em></p>
+  <p><em>Last updated: 3 December 2026</em></p>
 
-  <p>KPS Agent is a personal assistant used only by its owner. It is not offered to the public,
-     and no one other than the owner can sign in to it.</p>
+  <p>KPS Agent is a free personal assistant shared with a small group of lab members and friends.
+     Each person signs in with their own Google account and only ever sees and changes their own data.</p>
 
-  <h2>What it accesses</h2>
+  <h2>What it accesses (for the signed-in person only)</h2>
   <ul>
-    <li><b>Google Calendar</b>: to show, create, move and cancel the owner's events when the owner asks.</li>
-    <li><b>Google Drive (only files created by this app)</b>: to keep the owner's "PhD Progress Log" spreadsheet.
-        It cannot see any other files.</li>
-    <li><b>A published Outlook calendar link</b> (read-only), if the owner adds one.</li>
+    <li><b>Basic profile</b> (name, email): to show who is signed in.</li>
+    <li><b>Google Calendar</b>: to show, create, move and cancel <em>your</em> events when you ask.</li>
+    <li><b>Google Drive — only files created by this app</b>: your "PhD Progress Log" spreadsheet.
+        It cannot see any of your other files.</li>
+    <li><b>Google Drive — hidden app data folder</b>: a small settings file (your optional Gemini key
+        and Outlook link). Only KPS Agent can read it, and it stays in your Drive.</li>
+    <li><b>A published Outlook calendar link</b> (read-only), only if you add one.</li>
   </ul>
 
-  <h2>How data is used</h2>
+  <h2>How data is used and stored</h2>
   <ul>
-    <li>Calendar and log data are used only to answer the owner's own requests inside the app.</li>
-    <li>Requests are processed by the Google Gemini API to understand what the owner asked.</li>
+    <li>Your data is used only to answer your own requests inside the app.</li>
+    <li>KPS Agent has <b>no database</b>: it keeps nothing about you on its side. Your calendar stays in Google
+        Calendar, your log and settings stay in your own Google Drive.</li>
+    <li>Sign-in is valid for about one hour; after that you simply sign in again.</li>
+    <li>In Basic mode no AI service is used. In Smart mode your requests are processed by the Google Gemini
+        API using <b>your own</b> Gemini key.</li>
+    <li>Voice is converted to text by your browser's speech recognition (Google in Chrome).</li>
     <li>No data is sold, shared with third parties, or used for advertising.</li>
-    <li>The app does not keep its own copy of calendar data. The only stored data is the
-        owner's log spreadsheet, in the owner's own Google Drive.</li>
   </ul>
 
   <h2>Google API Services User Data Policy</h2>
